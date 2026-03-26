@@ -1,0 +1,19 @@
+{
+  "name": "ai-armor-example",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test:core": "tsx test-core.ts",
+    "test:safety": "tsx test-safety.ts",
+    "test:nuxt": "nuxi dev",
+    "test:all": "tsx test-core.ts && tsx test-safety.ts"
+  },
+  "dependencies": {
+    "ai-armor": "0.1.7"
+  },
+  "devDependencies": {
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
